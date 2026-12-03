@@ -1,0 +1,32 @@
+:root {
+  --bg: #000;
+  --ink: #ece8df;
+  --dim: #8d8a84;
+  --blue: #6f93e6;
+  --red: #b3202a;
+  --line: #2b2b2b;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body {
+  min-height: 100svh;
+  font-family: "Noto Serif KR", "Noto Serif JP", "Nanum Myeongjo", "Hiragino Mincho ProN", "Yu Mincho", "Times New Roman", serif;
+  line-height: 1.8;
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+}
+.wrap { max-width: 520px; margin: 0 auto; padding: 12vh 24px 8vh; }
+h1 { margin: 0; font-size: clamp(40px, 12vw, 64px); font-weight: 700; line-height: 1.1; letter-spacing: .01em; }
+.sub { margin: 10px 0 0; color: var(--blue); font-size: 16px; }
+.langs { margin: 56px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.langs a {
+  display: block; padding: 22px 4px; font-size: 28px;
+  color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line);
+  transition: color .2s, padding-left .2s;
+}
+.langs a:hover, .langs a:focus-visible { color: var(--blue); padding-left: 14px; }
+a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.back { display: inline-block; margin-bottom: 40px; color: var(--dim); text-decoration: none; font-size: 15px; }
+.back:hover { color: var(--ink); }
+.notice { margin: 48px 0 0; padding-left: 16px; border-left: 3px solid var(--red); font-size: 18px; }
+.synopsis { margin: 40px 0 0; color: #cfcac0; font-size: 16px; }
+@media (prefers-reduced-motion: reduce) { .langs a { transition: none; } }
